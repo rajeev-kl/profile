@@ -1,40 +1,67 @@
-export const SKILLS = [
-  { name: 'Python', category: 'languages' },
-  { name: 'Django & DRF', category: 'framework' },
-  { name: 'FastAPI', category: 'framework' },
-  { name: 'Flask', category: 'framework' },
-  { name: 'Java (Spring Boot)', category: 'languages' },
-  { name: 'C++20', category: 'languages' },
-  { name: 'PostgreSQL / pgvector', category: 'database' },
-  { name: 'Redis', category: 'database' },
-  { name: 'Elasticsearch', category: 'database' },
-  { name: 'MySQL / MongoDB', category: 'database' },
-  { name: 'LangGraph / LangChain', category: 'ai' },
-  { name: 'LlamaIndex', category: 'ai' },
-  { name: 'RAG Pipelines', category: 'ai' },
-  { name: 'MCP / Agentic Workflows', category: 'ai' },
-  { name: 'AWS', category: 'cloud' },
-  { name: 'Azure', category: 'cloud' },
-  { name: 'Oracle Cloud', category: 'cloud' },
-  { name: 'Ansible', category: 'devops' },
-  { name: 'Docker', category: 'devops' },
-  { name: 'GitHub Actions', category: 'devops' },
-  { name: 'Terraform', category: 'devops' },
-  { name: 'Nginx', category: 'devops' },
-  { name: 'Flyway', category: 'devops' },
-  { name: 'Sentry', category: 'devops' },
-  { name: 'Stripe', category: 'framework' },
-  { name: 'SendGrid', category: 'framework' },
-  { name: 'OpenCode', category: 'ai' },
-  { name: 'Anthropic Claude Code', category: 'ai' },
-  { name: 'OpenAI Codex CLI', category: 'ai' },
-  { name: 'Google Gemini', category: 'ai' },
+export const SKILL_GROUPS = [
+  {
+    category: 'Languages',
+    items: ['Python', 'TypeScript', 'Java', 'C++20', 'SQL', 'GLSL'],
+  },
+  {
+    category: 'Frameworks & Libraries',
+    items: [
+      'Django & DRF',
+      'FastAPI',
+      'Flask',
+      'Spring Boot',
+      'Node.js',
+      'Fastify',
+      'Vue 3 & Pinia',
+      'Drizzle ORM',
+      'Zod',
+      'React',
+    ],
+  },
+  {
+    category: 'AI & Agentic Systems',
+    items: [
+      'LangGraph & LangChain',
+      'LlamaIndex',
+      'RAG Pipelines',
+      'MCP',
+      'OpenCode',
+      'Claude Code',
+      'Codex CLI',
+      'Google Gemini',
+    ],
+  },
+  {
+    category: 'Databases & Storage',
+    items: ['PostgreSQL / pgvector', 'SQLite', 'Redis', 'Elasticsearch', 'MySQL', 'MongoDB'],
+  },
+  {
+    category: 'Cloud & DevOps',
+    items: [
+      'AWS',
+      'Azure',
+      'Oracle Cloud',
+      'Terraform',
+      'Ansible',
+      'Docker & Compose',
+      'GitHub Actions',
+      'Caddy',
+      'Nginx',
+      'Cloudflare Tunnel',
+      'Flyway',
+      'Sentry',
+    ],
+  },
+  {
+    category: 'Integrations & Auth',
+    items: ['Stripe', 'WorkOS', 'SendGrid', 'Twilio'],
+  },
 ];
 
-export const OVERVIEW = `A Lead Software Engineer & Platform Architect who helps product teams launch dependable AI-native platforms across fintech, edtech, and SaaS. I blend Java (Spring Boot) and Python (Django/DRF) with modern data stores such as PostgreSQL, Redis, and Elasticsearch, and deploy them across AWS, Azure, and Oracle Cloud with an eye on observability and zero-downtime releases.
+export const OVERVIEW = `I'm a Lead Software Engineer and former founder with 8+ years of experience across full-time roles, founding startups, and freelance/contract engagements—turning complex, ambiguous problems into shipped systems across enterprise AI, fintech, robotics, edtech, and SaaS. My core stack spans Python, TypeScript (Node.js), and Java (Spring Boot), backed by PostgreSQL, Redis, and Elasticsearch across AWS, Azure, and Oracle Cloud.
 
-My playbook mixes systems thinking with AI-driven automation: multi-agent orchestration pipelines, transactional outbox engines, and state machine architectures that enforce correctness at scale. The goal is always the same: give engineers clear guardrails and give end users a fast, predictable experience.
+My leadership approach was forged early: founding prodot right out of college with a 5-member undergraduate team taught me how to own the entire lifecycle—hardware, vision, operations, and execution—and deliver regardless of resource or team constraints. I've carried that same ownership into directing startup delivery at Razonica, shipping independent client contracts (VerifAI, Vivasvana, ComBuyn), and leading a 10-member cross-functional team at ZeroTo1.
 
-Lately, I've been building AI-orchestrated development workflows where manager agents decompose requirements and delegate to specialized subagent fleets, with complexity-based model routing from simple fixes to critical architecture decisions.`;
+On the engineering side, I pair strong systems fundamentals—multi-tenant isolation, finite state machines, transactional outbox engines, and hardened container topologies—with agentic workflows that give teams clear guardrails and predictable velocity.`;
 
-export const BANNER_TAGLINE = `Lead Software Engineer who transforms complex business challenges into bulletproof, AI-native systems. I've engineered fintech platforms with 19-state transactional engines, built multi-agent development pipelines, and orchestrated seamless cloud migrations across AWS, Azure, and Oracle.`;
+export const BANNER_TAGLINE = `8+ years across full-time roles, founding startups, and freelance/contract engagements—shipping AI-native platforms, distributed backends, and zero-to-one products across enterprise AI, fintech, robotics, and SaaS. From bootstrapping a warehouse automation startup with an undergraduate team to leading a 10-member cross-functional team at ZeroTo1, I turn ambiguity and constraints into shipped systems.`;

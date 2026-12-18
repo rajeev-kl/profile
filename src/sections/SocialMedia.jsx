@@ -1,21 +1,22 @@
 import React from 'react';
 import OptimizedMotion from '../components/OptimizedMotion';
 import { Linkedin, Github, FileText } from 'lucide-react';
+import { SITE } from '../data/site';
 
 const LINKS = [
   {
     label: 'LinkedIn',
-    url: 'https://linkedin.com/in/rajeev-k-l/',
+    url: SITE.linkedin,
     icon: Linkedin,
   },
   {
     label: 'GitHub',
-    url: 'https://github.com/rajeev-kl',
+    url: SITE.github,
     icon: Github,
   },
   {
     label: 'Resume',
-    url: 'https://drive.google.com/file/d/1VQiO2iw7QjnP7e9oR1oE_zoOicBzVOr6/view',
+    url: SITE.resume,
     icon: FileText,
   },
 ];
@@ -31,7 +32,7 @@ const SocialMedia = () => {
           hidden: { opacity: 0 },
           visible: {
             opacity: 1,
-            transition: { staggerChildren: 0.15 },
+            transition: { staggerChildren: 0.12 },
           },
         }}
         className="flex justify-center gap-4 md:gap-6 flex-wrap"
@@ -40,10 +41,10 @@ const SocialMedia = () => {
           <OptimizedMotion
             key={link.label}
             variants={{
-              hidden: { opacity: 0, y: 20 },
+              hidden: { opacity: 0, y: 16 },
               visible: { opacity: 1, y: 0 },
             }}
-            whileHover={{ scale: 1.05 }}
+            whileHover={{ scale: 1.04 }}
           >
             <a
               href={link.url}

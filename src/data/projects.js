@@ -23,18 +23,6 @@ export const PROJECTS = [
     tech: ['Ansible', 'Oracle Cloud', 'Docker', 'Nginx', 'GitHub Actions'],
   },
   {
-    title: 'GTorq',
-    period: 'Personal Project',
-    summary: 'Alembic-free migration tool for SQLModel with a Django-style CLI.',
-    highlights: [
-      'Auto-detects model and column creation and deletion from SQLModel metadata diffs.',
-      'Generates Python migration files with forward and rollback support.',
-      'Tracks migration progress in a database table with per-operation status.',
-      'Exposes a Django-style CLI: makemigrations, migrate, showmigrations.',
-    ],
-    tech: ['Python', 'SQLModel', 'SQLAlchemy', 'Poetry', 'CLI'],
-  },
-  {
     title: 'Aqueduct',
     period: 'Personal Project',
     summary: 'Lightweight macOS window manager with dynamic grid layouts and workspace snapshots.',

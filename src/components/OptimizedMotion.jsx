@@ -1,8 +1,8 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 const OptimizedMotion = ({ children, ...props }) => {
-  return <motion.div {...props}>{children}</motion.div>;
+  return <m.div {...props}>{children}</m.div>;
 };
 
 export default OptimizedMotion;
